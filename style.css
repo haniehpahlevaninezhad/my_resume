@@ -19,7 +19,20 @@ header {
     background-color: #172554;
     color: white;
     text-align: center;
-    padding: 55px 20px;
+    padding: 45px 20px;
+}
+
+.hero h1 {
+    font-size: 30px;
+}
+
+.hero h3 {
+    color: #bfdbfe;
+}
+
+.hero p {
+    color: #e2e8f0;
+    line-height: 2;
 }
 
 .profile {
@@ -37,45 +50,35 @@ header {
     border: 4px solid white;
 }
 
-header h1 {
-    font-size: 30px;
-    margin-top: 20px;
-}
-
-header h3 {
-    color: #bfdbfe;
-}
-
-header p {
-    color: #e2e8f0;
-    margin-bottom: 30px;
-}
-
 .btn, .github-btn {
     display: inline-block;
     background-color: #3b82f6;
     color: white;
     text-decoration: none;
-    padding: 12px 25px;
+    padding: 12px 22px;
     border-radius: 8px;
-    margin-top: 10px;
+    margin: 8px;
 }
 
 .btn:hover, .github-btn:hover {
     background-color: #1d4ed8;
 }
 
+.github {
+    background-color: #475569;
+}
+
 nav {
     background-color: #1e3a8a;
     text-align: center;
-    padding: 18px 10px;
+    padding: 17px;
 }
 
 nav a {
-    display: inline-block;
     color: white;
     text-decoration: none;
-    margin: 8px 12px;
+    margin: 10px;
+    display: inline-block;
 }
 
 nav a:hover {
@@ -85,14 +88,14 @@ nav a:hover {
 .container {
     width: 85%;
     max-width: 1000px;
-    margin: 35px auto;
+    margin: 30px auto;
 }
 
 section {
     background-color: white;
-    padding: 28px;
+    padding: 25px;
     margin-bottom: 25px;
-    border-radius: 15px;
+    border-radius: 14px;
     border: 1px solid #dbeafe;
     box-shadow: 0 4px 12px #00000010;
 }
@@ -101,11 +104,33 @@ h2 {
     color: #1e3a8a;
     border-bottom: 2px solid #bfdbfe;
     padding-bottom: 12px;
-    margin-bottom: 25px;
 }
 
 section p {
     line-height: 2;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 12px;
+    border: 3px solid #dbeafe;
 }
 
 .info-card {
@@ -113,7 +138,7 @@ section p {
     border-right: 4px solid #3b82f6;
     padding: 15px;
     margin: 15px 0;
-    border-radius: 8px;
+    border-radius: 9px;
 }
 
 .info-card h3 {
@@ -122,9 +147,8 @@ section p {
 
 .skills {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
     gap: 18px;
+    flex-wrap: wrap;
 }
 
 .skill-card {
@@ -139,15 +163,11 @@ section p {
 
 .skill-card h3 {
     color: #1d4ed8;
-    font-size: 22px;
+    font-size: 23px;
 }
 
 section a {
     color: #1d4ed8;
-}
-
-.github-btn {
-    margin-top: 15px;
 }
 
 footer {
@@ -167,21 +187,32 @@ footer p {
         width: 92%;
     }
 
-    header h1 {
+    .hero h1 {
         font-size: 24px;
     }
 
+    nav {
+        padding: 10px;
+    }
+
     nav a {
-        margin: 7px;
+        margin: 6px;
         font-size: 13px;
     }
 
-    section {
-        padding: 20px;
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        max-width: 100%;
     }
 
     .skills {
         flex-direction: column;
     }
 
+    section {
+        padding: 18px;
+    }
 }
