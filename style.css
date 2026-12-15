@@ -14,7 +14,7 @@ body {
 }
 
 .container {
-    width: 90%;
+    width: 92%;
     max-width: 1000px;
     margin: auto;
 }
@@ -32,12 +32,15 @@ header h1 {
 
 nav {
     margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 8px;
     font-size: 14px;
 }
 
@@ -49,12 +52,12 @@ nav a:hover {
     background: linear-gradient(135deg, #193c60, #287ca2);
     color: white;
     text-align: center;
-    padding: 65px 15px;
+    padding: 55px 15px;
 }
 
 .profile {
-    width: 90px;
-    height: 90px;
+    width: 85px;
+    height: 85px;
     background-color: white;
     color: #193c60;
     border-radius: 50%;
@@ -82,8 +85,8 @@ nav a:hover {
 }
 
 section {
-    padding-top: 40px;
-    padding-bottom: 20px;
+    padding-top: 35px;
+    padding-bottom: 15px;
 }
 
 section h2 {
@@ -96,9 +99,9 @@ section h2 {
 .about-box {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 20px;
     background: white;
-    padding: 25px;
+    padding: 22px;
     border-radius: 12px;
     box-shadow: 0 3px 12px #00000010;
 }
@@ -106,9 +109,14 @@ section h2 {
 .about-box img {
     width: 150px;
     height: 150px;
+    min-width: 150px;
     object-fit: cover;
     border-radius: 12px;
 }
+
+.about-text {
+    flex: 1;
+    min-width: 0;
 }
 
 .card {
@@ -146,6 +154,7 @@ section h2 {
 
 a {
     color: #247da4;
+    overflow-wrap: anywhere;
 }
 
 footer {
@@ -156,27 +165,50 @@ footer {
     margin-top: 40px;
 }
 
-@media (max-width: 650px) {
+/* تنظیمات نمایشگر کوچک */
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    .hero {
+        padding: 40px 12px;
+    }
+
     .about-box {
-        flex-direction: column;
-        text-align: center;
+        padding: 14px;
+        gap: 12px;
     }
 
     .about-box img {
-        max-width: 100%;
-        width: 220px;
+        width: 105px;
+        height: 105px;
+        min-width: 105px;
+    }
+
+    .about-text {
+        font-size: 12px;
     }
 
     .cards {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .card {
+        padding: 14px;
+    }
+
+    nav {
+        gap: 8px;
     }
 
     nav a {
-        display: inline-block;
-        margin: 4px;
+        font-size: 12px;
     }
 
-    header h1 {
-        font-size: 23px;
+    .skill {
+        padding: 7px 12px;
+        font-size: 13px;
     }
 }
