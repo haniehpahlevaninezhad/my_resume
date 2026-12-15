@@ -104,9 +104,11 @@ section h2 {
 }
 
 .about-box img {
-    width: 220px;
-    max-width: 40%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
     border-radius: 12px;
+}
 }
 
 .card {
