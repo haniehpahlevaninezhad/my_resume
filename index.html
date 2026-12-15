@@ -10,15 +10,12 @@
 
 <body>
 
-<header>
-    <div class="container">
-        <h1>هانیه پهلوانی نژاد</h1>
-        <p>دانشجوی مهندسی کامپیوتر | علاقه‌مند به طراحی وب</p>
-
+<header class="header">
+    <div class="container nav">
+        <h2>My Resume</h2>
         <nav>
             <a href="#about">درباره من</a>
             <a href="#education">تحصیلات</a>
-            <a href="#experience">سوابق کاری</a>
             <a href="#skills">مهارت‌ها</a>
             <a href="#contact">ارتباط با من</a>
         </nav>
@@ -26,112 +23,161 @@
 </header>
 
 <section class="hero">
-    <div class="container">
-        <div class="profile">
-            <span>HP</span>
-        </div>
+    <div class="container hero-content">
 
-        <h2>به وب‌سایت رزومه من خوش آمدید</h2>
-        <p>علاقه‌مند به دنیای فناوری، برنامه‌نویسی و یادگیری مهارت‌های جدید</p>
-
-        <a class="button" href="https://github.com/haniehpahlevaninezhad">
-            مشاهده GitHub
-        </a>
-    </div>
-</section>
-
-<section id="about" class="container">
-    <h2>درباره من</h2>
-
-    <div class="about-box">
-        <img src="file_0000000023c48210af49895594d05d47.png"
-             alt="فضای کاری و برنامه نویسی">
-
-        <div>
+        <div class="hero-text">
+            <p class="welcome">به وب‌سایت شخصی من خوش آمدید</p>
+            <h1>هانیه پهلوانی نژاد</h1>
+            <h3>دانشجوی مهندسی کامپیوتر</h3>
             <p>
-                من هانیه پهلوانی نژاد هستم، دانشجوی مهندسی کامپیوتر.
-                به کامپیوتر، طراحی وب و یادگیری فناوری‌های جدید علاقه دارم.
-                هدف من افزایش دانش و مهارت در زمینه برنامه‌نویسی است.
+                علاقه‌مند به دنیای کامپیوتر، طراحی وب و یادگیری مهارت‌های جدید.
             </p>
-
-            <p><strong>نام:</strong> هانیه پهلوانی نژاد</p>
-            <p><strong>شماره دانشجویی:</strong> 40218841054005</p>
-            <p><strong>سن:</strong> 21 سال</p>
-            <p><strong>شهر:</strong> اصفهان</p>
+            <a href="#about" class="btn">بیشتر درباره من</a>
         </div>
+
+        <div class="hero-image">
+            <img src="profile.png" alt="تصویر فضای برنامه نویسی">
+        </div>
+
     </div>
 </section>
 
-<section id="education" class="container">
-    <h2>تحصیلات</h2>
+<main class="container">
 
-    <div class="card">
-        <h3>مهندسی کامپیوتر</h3>
-        <p>دانشگاه خمینی شهر</p>
-        <p>مقطع تحصیلی: کارشناسی</p>
-    </div>
-</section>
+    <section id="about" class="section">
+        <h2 class="section-title">درباره من</h2>
+        <p class="about-text">
+            من هانیه پهلوانی نژاد هستم و در رشته مهندسی کامپیوتر تحصیل می‌کنم.
+            به تکنولوژی، برنامه‌نویسی و طراحی وب علاقه دارم.
+            همیشه تلاش می‌کنم دانش و مهارت‌های خودم را افزایش دهم
+            و تجربه‌های جدیدی به دست بیاورم.
+        </p>
+    </section>
 
-<section id="experience" class="container">
-    <h2>سوابق کاری</h2>
+    <section class="section">
+        <h2 class="section-title">اطلاعات شخصی</h2>
 
-    <div class="cards">
+        <div class="table-wrapper">
+            <table>
+                <tr>
+                    <th>نام و نام خانوادگی</th>
+                    <td>هانیه پهلوانی نژاد</td>
+                </tr>
+                <tr>
+                    <th>سن</th>
+                    <td>۲۱ سال</td>
+                </tr>
+                <tr>
+                    <th>شماره دانشجویی</th>
+                    <td>40218841054005</td>
+                </tr>
+                <tr>
+                    <th>شهر</th>
+                    <td>اصفهان</td>
+                </tr>
+                <tr>
+                    <th>رشته تحصیلی</th>
+                    <td>مهندسی کامپیوتر</td>
+                </tr>
+                <tr>
+                    <th>ایمیل</th>
+                    <td>haniehpahlevaninezhad@gmail.com</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <h2 class="section-title">تحصیلات</h2>
+
         <div class="card">
-            <h3>سازمان مخابرات</h3>
-            <p>فعالیت در حوزه خدمات و امور مخابراتی</p>
+            <span class="card-icon">🎓</span>
+            <h3>مهندسی کامپیوتر</h3>
+            <p>دانشگاه خمینی شهر</p>
+            <p>در حال تحصیل</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">سوابق کاری</h2>
+
+        <div class="cards">
+            <div class="card">
+                <span class="card-icon">💻</span>
+                <h3>مخابرات</h3>
+                <p>فعالیت در حوزه خدمات و امور مخابراتی</p>
+            </div>
+
+            <div class="card">
+                <span class="card-icon">📚</span>
+                <h3>تدریس زبان انگلیسی</h3>
+                <p>آموزش زبان انگلیسی به زبان‌آموزان</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">مهارت‌های تخصصی</h2>
+
+        <div class="skill">
+            <div class="skill-info">
+                <span>HTML</span>
+                <span>80%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar html"></div>
+            </div>
         </div>
 
-        <div class="card">
-            <h3>تدریس زبان انگلیسی</h3>
-            <p>آموزش زبان انگلیسی به زبان‌آموزان</p>
+        <div class="skill">
+            <div class="skill-info">
+                <span>CSS</span>
+                <span>70%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar css"></div>
+            </div>
         </div>
-    </div>
-</section>
 
-<section id="skills" class="container">
-    <h2>مهارت‌ها</h2>
+        <div class="skill">
+            <div class="skill-info">
+                <span>PHP</span>
+                <span>50%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar php"></div>
+            </div>
+        </div>
+    </section>
 
-    <div class="skills">
-        <div class="skill">HTML</div>
-        <div class="skill">CSS</div>
-        <div class="skill">PHP</div>
-        <div class="skill">طراحی وب</div>
-        <div class="skill">کار با کامپیوتر</div>
-    </div>
-</section>
+    <section class="section">
+        <h2 class="section-title">زبان‌ها</h2>
 
-<section class="container">
-    <h2>زبان‌ها</h2>
+        <div class="language-box">
+            <span>فارسی</span>
+            <span>انگلیسی</span>
+        </div>
+    </section>
 
-    <div class="card">
-        <p>فارسی: زبان مادری</p>
-        <p>انگلیسی: سطح متوسط</p>
-    </div>
-</section>
+    <section id="contact" class="section contact">
+        <h2 class="section-title">ارتباط با من</h2>
+        <p>ایمیل:</p>
+        <a href="mailto:haniehpahlevaninezhad@gmail.com">
+            haniehpahlevaninezhad@gmail.com
+        </a>
 
-<section id="contact" class="container">
-    <h2>ارتباط با من</h2>
-
-    <div class="card">
-        <p>
-            ایمیل:
-            <a href="mailto:haniehpahlevaninezhad@gmail.com">
-                haniehpahlevaninezhad@gmail.com
+        <p class="github">
+            گیت‌هاب:
+            <a href="https://github.com/haniehpahlevaninezhad" target="_blank">
+                مشاهده پروفایل من
             </a>
         </p>
+    </section>
 
-        <p>
-            GitHub:
-            <a href="https://github.com/haniehpahlevaninezhad">
-                مشاهده پروفایل
-            </a>
-        </p>
-    </div>
-</section>
+</main>
 
 <footer>
-    <p>تمامی حقوق متعلق به هانیه پهلوانی نژاد است.</p>
-    <p>طراحی شده با HTML و CSS</p>
+    <p>طراحی شده توسط هانیه پهلوانی نژاد | 2026</p>
 </footer>
 
 </body>
